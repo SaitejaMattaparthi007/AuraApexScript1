@@ -48,10 +48,10 @@ jobs:
         uses: codescan-io/codescan-scanner-action@3.0
         with:
           scanChangedFilesOnly: true
-          organization: customrules-xpath
-          projectKey: ghactions-pre3
-          codeScanUrl: https://preview.codescan.io/
-          login: squ_800aca0b275b8416aa31965bd8d3e258d2b1af36
+          organization: cs-release-25-1-12
+          projectKey: ghactions-prod1
+          codeScanUrl: https://app-eu.codescan.io/
+          login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           
           # SARIF generation enabled
           generateSarifFile: true
@@ -64,10 +64,10 @@ jobs:
         uses: codescan-io/codescan-scanner-action@3.0
         with:
           scanChangedFilesOnly: true
-          organization: customrules-xpath
-          projectKey: ghactions-pre3
-          codeScanUrl: https://preview.codescan.io/
-          login: squ_800aca0b275b8416aa31965bd8d3e258d2b1af36
+          organization: cs-release-25-1-12
+          projectKey: ghactions-prod1
+          codeScanUrl: https://app-eu.codescan.io/
+          login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           # SARIF generation enabled
           generateSarifFile: true
 
