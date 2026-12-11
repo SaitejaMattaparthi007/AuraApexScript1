@@ -29,12 +29,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Cache files
-        uses: actions/cache@v6
+        uses: actions/cache@v4
         with:
           path: ~/.sonar
           key: ${{ runner.os }}-sonar
@@ -45,13 +45,13 @@ jobs:
       # -----------------------------
       - name: Run CodeScan On Push
         if: github.event_name == 'push'
-        uses: codescan-io/codescan-scanner-action@prerelease-3.1
+        uses: codescan-io/codescan-scanner-action@3.0
         with:
           scanChangedFilesOnly: true
-          organization: vadevtesting
-          projectKey: newgh-actions-admin
-          codeScanUrl: https://vadev.codescan.io/
-          login: squ_5c1c6f53842fe07ee8ca124fac701a552f26f5dd
+          organization: customrules-xpath
+          projectKey: ghactions-pre1
+          codeScanUrl: https://preview.codescan.io/
+          login: squ_800aca0b275b8416aa31965bd8d3e258d2b1af36
           
           # SARIF generation enabled
           generateSarifFile: true
@@ -61,13 +61,13 @@ jobs:
       # -----------------------------
       - name: Run CodeScan On PR
         if: github.event_name == 'pull_request'
-        uses: codescan-io/codescan-scanner-action@prerelease-3.1
+        uses: codescan-io/codescan-scanner-action@3.0
         with:
           scanChangedFilesOnly: true
-          organization: vadevtesting
-          projectKey: newgh-actions-admin
-          codeScanUrl: https://vadev.codescan.io/
-          login: squ_5c1c6f53842fe07ee8ca124fac701a552f26f5dd
+          organization: customrules-xpath
+          projectKey: ghactions-pre1
+          codeScanUrl: https://preview.codescan.io/
+          login: squ_800aca0b275b8416aa31965bd8d3e258d2b1af36
           # SARIF generation enabled
           generateSarifFile: true
 
@@ -97,7 +97,7 @@ jobs:
       # # SARIF Artifact Upload
       # # -----------------------------
       - name: Archive CodeScan SARIF results
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v4
         with:
           name: codescan-sarif
           path: codescan.sarif
