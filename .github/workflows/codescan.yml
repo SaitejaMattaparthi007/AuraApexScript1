@@ -49,7 +49,7 @@ jobs:
         with:
           scanChangedFilesOnly: true
           organization: cs-release-25-1-12
-          projectKey: ghactions-prod1
+          projectKey: ghactions-prod2
           codeScanUrl: https://app-eu.codescan.io/
           login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           
@@ -65,7 +65,7 @@ jobs:
         with:
           scanChangedFilesOnly: true
           organization: cs-release-25-1-12
-          projectKey: ghactions-prod1
+          projectKey: ghactions-prod2
           codeScanUrl: https://app-eu.codescan.io/
           login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           # SARIF generation enabled
