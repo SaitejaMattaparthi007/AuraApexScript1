@@ -11,7 +11,7 @@ public class SophosUnusedParameterTests {
      * Expected: No issue for 'name'.
      */
     public void basicVariableUsage(String name) {
-        String cond = 'Name = :name', 'Name2 = :name2';
+        string cond = "Name = :name" + " Name2 = :name2";
         // Simulating a dynamic SOQL sink
         Database.query('SELECT Id FROM Account WHERE ' + cond);
     }
