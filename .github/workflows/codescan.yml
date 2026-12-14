@@ -54,7 +54,7 @@ jobs:
           login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           
           # SARIF generation enabled
-          generateSarifFile: false
+          generateSarifFile: true
 
       # -----------------------------
       # CodeScan Analysis - Pull Request
@@ -69,7 +69,7 @@ jobs:
           codeScanUrl: https://app-eu.codescan.io/
           login: squ_0d4b5f5f72159fec1ad7ed79064d123d4a0e38a0
           # SARIF generation enabled
-          generateSarifFile: false
+          generateSarifFile: true
 
           args: |
             sonar.pullrequest.branch=${{ github.head_ref }}
